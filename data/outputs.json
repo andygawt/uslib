@@ -160,5 +160,77 @@
     "url": "https://www.nbcnews.com/business/economy/bessent-iran-sanctions-d-day-rcna594103",
     "people": [],
     "description": "Coverage of new secondary sanctions threats against Iran and international cooperation efforts."
+  },
+  {
+    "date": "2026-08-22",
+    "type": "media",
+    "outlet": "NPR",
+    "title": "Foreign policy expert Andrew Gawthorpe on Trump's new financial war on Iran",
+    "url": "https://www.npr.org/2026/08/22/nx-s1-5938072/foreign-policy-expert-andrew-gawthorpe-on-trumps-new-financial-war-on-iran",
+    "people": ["Andrew Gawthorpe"],
+    "description": "In-depth interview on Trump's financial warfare strategy against Iran and its implications for US foreign policy."
+  },
+  {
+    "date": "2026-03-12",
+    "type": "media",
+    "outlet": "Sydney Morning Herald",
+    "title": "A widening war: How the Trump-Iran conflict is redrawing the global map",
+    "url": "https://www.smh.com.au/world/middle-east/a-widening-war-how-the-trump-iran-conflict-is-redrawing-the-global-map-20260312-p5o9va.html",
+    "people": ["Andrew Gawthorpe"],
+    "description": "Analysis of how the Trump-Iran conflict is reshaping global geopolitics and alliance structures."
+  },
+  {
+    "date": "2025-11-06",
+    "type": "media",
+    "outlet": "BBC",
+    "title": "Trump wants South Africa out of the G20 as it gears up for world summit",
+    "url": "https://www.bbc.com/news/articles/cy0kdvlwl9jo",
+    "people": ["Andrew Gawthorpe"],
+    "description": "Expert commentary on Trump's approach to multilateral institutions and the G20."
+  },
+  {
+    "date": "2017-05-15",
+    "type": "media",
+    "outlet": "Foreign Affairs",
+    "title": "Theresa May's Gamble",
+    "url": "https://www.foreignaffairs.com/articles/united-kingdom/2017-05-15/theresa-mays-gamble",
+    "people": ["Andrew Gawthorpe"],
+    "description": "Analysis of Theresa May's political strategy in one of the world's leading foreign policy publications."
+  },
+  {
+    "date": "2016-01-27",
+    "type": "media",
+    "outlet": "Foreign Affairs",
+    "title": "Left and Gone: Corbyn's Labour Revolution and its Discontents",
+    "url": "https://www.foreignaffairs.com/articles/united-kingdom/2016-01-27/left-and-gone",
+    "people": ["Andrew Gawthorpe"],
+    "description": "Analysis of the transformation of the UK Labour Party under Jeremy Corbyn."
+  },
+  {
+    "date": "2014-01-16",
+    "type": "media",
+    "outlet": "Los Angeles Times",
+    "title": "Why Are Defense Secretaries Grumpy?",
+    "url": "http://articles.latimes.com/2014/jan/16/opinion/la-oe-gawthorpe-gates-book-20140116",
+    "people": ["Andrew Gawthorpe"],
+    "description": "Op-ed analyzing the relationship between defense secretaries and the White House."
+  },
+  {
+    "date": "2014-01-10",
+    "type": "media",
+    "outlet": "The Guardian",
+    "title": "What America Can Learn from the Indian Diplomat Saga",
+    "url": "http://www.theguardian.com/commentisfree/2014/jan/10/devyani-khobragade-india-diplomat-row",
+    "people": ["Andrew Gawthorpe"],
+    "description": "Commentary on US-India diplomatic relations in one of the UK's leading newspapers."
+  },
+  {
+    "date": "2012-09-18",
+    "type": "media",
+    "outlet": "The Guardian",
+    "title": "Arab Public Opinion Now Matters",
+    "url": "http://www.theguardian.com/commentisfree/2012/sep/18/arab-public-opinion-now-matters",
+    "people": ["Andrew Gawthorpe"],
+    "description": "Analysis of the changing role of public opinion in Middle Eastern politics."
   }
 ]
